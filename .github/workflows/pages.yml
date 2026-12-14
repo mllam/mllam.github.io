@@ -17,7 +17,7 @@ concurrency:
 
 env:
   # Bump this (in a PR) to update the roadmap page at /roadmap.
-  GITHUB_MILESTONE_ROADMAP_VERSION: "0.1.0"
+  GITHUB_MILESTONE_ROADMAP_VERSION: "0.1.1"
 
 jobs:
   deploy:
